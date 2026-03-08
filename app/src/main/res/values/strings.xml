@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Records</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="default_web_client_id">71122196593-juq6a8ouuketsd2idhsn2li74hb2j4o9.apps.googleusercontent.com</string>
+
+    <string-array name="gender_options">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+        <item>Prefer not to say</item>
+    </string-array>
+
+    <string-array name="semester_options">
+        <item>1st</item>
+        <item>2nd</item>
+        <item>3rd</item>
+        <item>4th</item>
+        <item>5th</item>
+        <item>6th</item>
+        <item>7th</item>
+        <item>8th</item>
+    </string-array>
+
+    <string-array name="status_options">
+        <item>Active</item>
+        <item>Inactive</item>
+        <item>Graduated</item>
+        <item>Suspended</item>
+        <item>On Leave</item>
+    </string-array>
+
+    <string-array name="sort_options">
+        <item>Name A–Z</item>
+        <item>Name Z–A</item>
+        <item>GPA High–Low</item>
+        <item>Newest First</item>
+    </string-array>
+</resources>
